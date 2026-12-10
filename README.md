@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36135979/README.md)
 # Website Sistem Pendaftaran Anggota Organisasi Mahasiswa
 
 ## Nama proyek
