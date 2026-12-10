@@ -27,14 +27,14 @@ README.md    dokumentasi
 ## Wireframe
 ```
 +------------------------------------------+
-| LOGO              Profil Kegiatan Tujuan [Daftar] |
+| LOGO     Profil Kegiatan Tujuan [Daftar] |
 +------------------------------------------+
 |  Belajar bersama,                        |
 |  berkarya bersama.     [Daftar sekarang] |
 +------------------------------------------+
 |  Profil organisasi (paragraf)            |
 +------------------------------------------+
-|  Informasi kegiatan: [kartu][kartu][kartu][kartu] |
+|  Informasi kegiatan:[kartu][kartu][kartu |
 +------------------------------------------+
 |  Tujuan organisasi (daftar)              |
 +------------------------------------------+
