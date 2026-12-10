@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HMI Informatika | Pendaftaran Anggota Baru 2027</title>
+<meta name="description" content="Daftar jadi anggota baru Himpunan Mahasiswa Informatika. Workshop, hackathon, dan jaringan lintas angkatan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#beranda"><b>HMI</b> Informatika</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Navigasi utama">
+    <a href="#profil">Profil</a>
+    <a href="#kegiatan">Kegiatan</a>
+    <a href="#tujuan">Tujuan</a>
+    <a href="#faq">FAQ</a>
+    <a href="#daftar" class="nav-cta">Daftar</a>
+  </nav>
+</header>
+
+<main id="beranda">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>
+        <span class="l1">Gabung.</span>
+        <span class="l2">Bikin sesuatu.</span>
+        <span class="l3">Naik level.</span>
+      </h1>
+      <p>Himpunan Mahasiswa Informatika buka pendaftaran anggota baru periode 2027. Isi formulirnya cuma dua menit.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#daftar">Daftar sekarang</a>
+        <a class="btn alt" href="#kegiatan">Lihat kegiatan</a>
+      </div>
+    </div>
+    <div class="hero-side" aria-hidden="true">
+      <div class="sticker">Pendaftaran<br>dibuka!</div>
+      <div class="stat s1"><b>120+</b> anggota aktif</div>
+      <div class="stat s2"><b>24</b> acara per tahun</div>
+      <div class="stat s3"><b>2015</b> berdiri sejak</div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Workshop mingguan</span><span>Hackathon</span><span>Kunjungan industri</span><span>Bakti masyarakat</span><span>Mentoring lintas angkatan</span>
+      <span>Workshop mingguan</span><span>Hackathon</span><span>Kunjungan industri</span><span>Bakti masyarakat</span><span>Mentoring lintas angkatan</span>
+    </div>
+  </div>
+
+  <section id="profil" class="block">
+    <h2>Siapa kami</h2>
+    <div class="profil-grid">
+      <p class="lead">HMI Informatika adalah tempat mahasiswa belajar hal yang nggak diajarkan di kelas: kerja tim, bikin produk beneran, dan ketemu orang yang sefrekuensi.</p>
+      <p>Kami berdiri sejak 2015 dan sekarang beranggotakan lebih dari 120 mahasiswa dari semua angkatan dan program studi. Nggak harus jago ngoding. Yang penting mau belajar dan mau ikut jalan.</p>
+    </div>
+  </section>
+
+  <section id="kegiatan" class="block tint">
+    <h2>Yang bakal lo ikutin</h2>
+    <ul class="cards">
+      <li class="c-violet"><h3>Workshop mingguan</h3><p>Web, mobile, dan data. Tiap Jumat sore, bareng mentor dari angkatan atas.</p></li>
+      <li class="c-pink"><h3>Hackathon internal</h3><p>Dua hari bikin produk dalam tim. Ada juri, ada hadiah, ada begadang.</p></li>
+      <li class="c-yellow"><h3>Kunjungan industri</h3><p>Main ke kantor perusahaan teknologi dan ngobrol langsung sama praktisi.</p></li>
+      <li class="c-mint"><h3>Bakti masyarakat</h3><p>Pelatihan literasi digital buat UMKM di sekitar kampus.</p></li>
+    </ul>
+  </section>
+
+  <section id="tujuan" class="block">
+    <h2>Tujuan organisasi</h2>
+    <ol class="goals">
+      <li><b>Skill naik</b><span>Meningkatkan keterampilan teknis dan non-teknis anggota.</span></li>
+      <li><b>Sirkel luas</b><span>Menyediakan ruang kolaborasi lintas angkatan.</span></li>
+      <li><b>Berdampak</b><span>Mengabdikan ilmu untuk masyarakat sekitar.</span></li>
+    </ol>
+  </section>
+
+  <section id="daftar" class="block tint">
+    <h2>Daftar jadi anggota</h2>
+    <p class="sub">Kartu anggota di samping ikut berubah waktu lo ngisi formulir.</p>
+    <div class="daftar-grid">
+      <form id="regForm" novalidate>
+        <div class="field">
+          <label for="nama">Nama lengkap</label>
+          <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Contoh: Rina Lestari" required>
+          <p class="error" id="err-nama" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="nim">NIM</label>
+          <input id="nim" name="nim" type="text" inputmode="numeric" placeholder="Contoh: 2410510123" required>
+          <p class="hint">Hanya angka, 8 sampai 12 digit.</p>
+          <p class="error" id="err-nim" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="nama@kampus.ac.id" required>
+          <p class="error" id="err-email" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="prodi">Program studi</label>
+          <select id="prodi" name="prodi" required>
+            <option value="">Pilih program studi</option>
+            <option>Teknik Informatika</option>
+            <option>Sistem Informasi</option>
+            <option>Teknik Elektro</option>
+            <option>Manajemen</option>
+            <option>Lainnya</option>
+          </select>
+          <p class="error" id="err-prodi" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="alasan">Alasan bergabung</label>
+          <textarea id="alasan" name="alasan" rows="4" placeholder="Ceritain kenapa lo mau gabung" required></textarea>
+          <p class="hint"><span id="count">0</span>/300 karakter, minimal 20.</p>
+          <p class="error" id="err-alasan" role="alert"></p>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn">Kirim pendaftaran</button>
+          <button type="reset" class="btn alt">Kosongkan</button>
+        </div>
+        <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+      </form>
+
+      <aside class="card-wrap" aria-label="Pratinjau kartu anggota">
+        <div class="idcard" id="idcard">
+          <div class="idcard-top"><b>HMI</b> Informatika<span>Anggota 2027</span></div>
+          <div class="avatar" id="pvAvatar">?</div>
+          <div class="pv-name" id="pvNama">Nama lengkap</div>
+          <div class="pv-row"><small>NIM</small><span id="pvNim">00000000</span></div>
+          <div class="pv-row"><small>Prodi</small><span id="pvProdi">Program studi</span></div>
+          <div class="pv-row"><small>Email</small><span id="pvEmail">nama@kampus.ac.id</span></div>
+          <div class="stamp" id="stamp">TERDAFTAR</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="faq" class="block">
+    <h2>Pertanyaan umum</h2>
+    <div class="faq">
+      <details><summary>Harus bisa ngoding dulu?</summary><p>Nggak. Banyak anggota kami mulai dari nol. Workshop disusun dari dasar.</p></details>
+      <details><summary>Boleh dari program studi lain?</summary><p>Boleh banget. Semua mahasiswa aktif bisa daftar.</p></details>
+      <details><summary>Biayanya berapa?</summary><p>Pendaftaran gratis. Kegiatan tertentu mungkin ada iuran kecil yang diumumkan sebelumnya.</p></details>
+      <details><summary>Setelah daftar, apa selanjutnya?</summary><p>Panitia mengirim konfirmasi lewat email dan mengundang lo ke grup orientasi.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <b>HMI Informatika</b>
+  <p>Sekretariat: Gedung Kemahasiswaan lt. 2. © 2026 Himpunan Mahasiswa Informatika.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
